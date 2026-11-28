@@ -124,5 +124,5 @@ Logs: `/Library/Logs/Scotta/scottad.log`.
 
 ## License
 
-[AGPL-3.0-only](LICENSE).
+[MIT](LICENSE).
 Scotta is not affiliated with Apple or with AlDente.
